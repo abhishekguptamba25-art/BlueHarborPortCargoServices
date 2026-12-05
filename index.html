@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlueHarbor Port Cargo Services</title>
+<meta name="description" content="Container and bulk cargo handling at the port, with live container tracking.">
+<link rel="icon" href="images/logo.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home"><img src="images/logo.svg" alt="BlueHarbor logo" width="36" height="36"><span>BlueHarbor</span></a>
+  <nav>
+    <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a>
+    <a href="#dashboard">Dashboard</a><a href="#track">Track</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="hero-text">
+    <h1>Port cargo handled fast, tracked clearly, cleared on time.</h1>
+    <p class="lead"><strong>Purpose:</strong> unload, store and release import and export cargo quickly, so importers never wonder where their container is.</p>
+    <p>BlueHarbor Port Cargo Services runs container and bulk cargo handling at the port. Every container is tracked from ship to gate.</p>
+    <a class="btn" href="#services">Get Started</a>
+    <a class="btn ghost" href="#track">Track a container</a>
+  </div>
+  <div class="hero-visual">
+    <img src="images/hero.svg" alt="Ship loading containers at BlueHarbor terminal">
+    <div class="live"><span>Vessels at berth now</span><b id="liveTemp">4</b><small>Updates as ships arrive and leave</small></div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About BlueHarbor</h2>
+  <div class="grid3">
+    <article><h3>What we do</h3><p>We unload and load ships, move containers to the storage yard, support customs checks and release cargo to trucks and trains.</p></article>
+    <article><h3>Who we serve</h3><p>Importers and exporters, shipping lines, freight forwarders, customs brokers and manufacturers.</p></article>
+    <article><h3>Where we operate</h3><p>Our terminal is on the Gujarat coast, serving cargo for Gujarat, Rajasthan, Madhya Pradesh and north India.</p></article>
+  </div>
+  <p class="value"><strong>Our promise:</strong> a short, predictable turnaround. Ships are berthed quickly, and containers are tracked at every step until they leave the gate.</p>
+</section>
+
+<section id="services">
+  <h2>Services and prices</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Service</th><th>Description</th><th>Price</th><th></th></tr></thead>
+    <tbody>
+      <tr><td>Container Handling</td><td>Unload or load a 20-foot container (1 TEU)</td><td>&#8377;3,200 per TEU</td><td><a href="#contact" data-service="Container Handling">Enquire</a></td></tr>
+      <tr><td>Bulk Cargo Handling</td><td>Coal, grain, fertiliser and similar loose cargo</td><td>&#8377;180 per tonne</td><td><a href="#contact" data-service="Bulk Cargo Handling">Enquire</a></td></tr>
+      <tr><td>Container Storage</td><td>Yard storage, first 3 days free</td><td>&#8377;250 per TEU per day</td><td><a href="#contact" data-service="Container Storage">Enquire</a></td></tr>
+      <tr><td>Customs Clearance Support</td><td>Document checks and inspection coordination</td><td>&#8377;2,500 per shipment</td><td><a href="#contact" data-service="Customs Clearance Support">Enquire</a></td></tr>
+      <tr><td>Refrigerated Container Power</td><td>Electric plug-in point for reefer containers</td><td>&#8377;900 per container per day</td><td><a href="#contact" data-service="Refrigerated Container Power">Enquire</a></td></tr>
+      <tr><td>Yard-to-Warehouse Transfer</td><td>Truck pickup from the terminal gate</td><td>&#8377;4,500 per trip</td><td><a href="#contact" data-service="Yard-to-Warehouse Transfer">Enquire</a></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Import and export paperwork follows national rules. See <a href="https://www.cbic.gov.in" target="_blank" rel="noopener">Indian Customs (CBIC)</a> for duties and procedures, and the <a href="https://shipmin.gov.in" target="_blank" rel="noopener">Ministry of Ports, Shipping and Waterways</a> for port policy.</p>
+</section>
+
+<section id="dashboard">
+  <h2>Port operations dashboard</h2>
+  <p class="sub">What the port manager needs to know right now: how much cargo moved, how fast, and what is still waiting.</p>
+  <div class="kpis" id="kpis"></div>
+  <div class="chartbox">
+    <h3>Containers handled and held this week</h3>
+    <div id="chart" role="img" aria-label="Bar chart of containers handled and held per day"></div>
+    <div class="legend"><i class="d"></i> Handled <i class="l"></i> Held for inspection</div>
+  </div>
+  <p><a href="#track">Open container tracking to check a pending container</a></p>
+</section>
+
+<section id="track">
+  <h2>Track your container</h2>
+  <p class="sub">Enter your container ID. Try one of these:
+    <button class="chip" data-id="BHCU1001">BHCU1001</button>
+    <button class="chip" data-id="BHCU1002">BHCU1002</button>
+    <button class="chip" data-id="BHCU1003">BHCU1003</button>
+    <button class="chip" data-id="BHCU1004">BHCU1004</button></p>
+  <form id="trackForm" class="row">
+    <label for="trackId" class="sr">Container ID</label>
+    <input id="trackId" placeholder="e.g. BHCU1002" autocomplete="off" required>
+    <button class="btn" type="submit">Track</button>
+  </form>
+  <div id="result" aria-live="polite"></div>
+</section>
+
+<section id="contact">
+  <h2>Contact and enquiry</h2>
+  <div class="grid2">
+    <div>
+      <p><strong>Email:</strong> <a href="mailto:operations@blueharbor.example">operations@blueharbor.example</a></p>
+      <p><strong>Phone:</strong> <a href="tel:+912838000000">+91 2838 000 000</a></p>
+      <p><strong>Location:</strong> BlueHarbor Terminal, Gate 2, Mundra Port Road, Kutch, Gujarat</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&query=Mundra+Port+Kutch+Gujarat" target="_blank" rel="noopener">Open our terminal in Google Maps</a></p>
+    </div>
+    <form id="enquiry">
+      <label for="name">Name</label><input id="name" required>
+      <label for="email">Email</label><input id="email" type="email" required>
+      <label for="service">Service</label>
+      <select id="service"><option>Container Handling</option><option>Bulk Cargo Handling</option><option>Container Storage</option><option>Customs Clearance Support</option><option>Refrigerated Container Power</option><option>Yard-to-Warehouse Transfer</option></select>
+      <label for="msg">Tell us about your cargo</label><textarea id="msg" rows="3" required></textarea>
+      <button class="btn" type="submit">Send enquiry</button>
+      <p id="sent" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer>&copy; 2026 BlueHarbor Port Cargo Services. A fictional company created for a class exercise.</footer>
+<script src="script.js"></script>
+</body>
+</html>
